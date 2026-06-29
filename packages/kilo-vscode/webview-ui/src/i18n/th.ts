@@ -1233,6 +1233,8 @@ export const dict = {
   "profile.balance.title": "ยอดคงเหลือ",
   "profile.balance.refresh": "รีเฟรชยอดคงเหลือ",
   "profile.action.dashboard": "แดชบอร์ด",
+  "profile.action.topUp": "เติมเงิน",
+  "profile.pass.subscribe": "รับ Kilo Pass เพื่อเพิ่มเครดิตและรับโบนัส",
   "profile.action.logout": "ออกจากระบบ",
 
   "settings.section.configuration": "การกำหนดค่า",

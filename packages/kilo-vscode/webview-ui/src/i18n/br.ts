@@ -1211,6 +1211,8 @@ export const dict = {
   "profile.balance.title": "Saldo",
   "profile.balance.refresh": "Atualizar saldo",
   "profile.action.dashboard": "Painel",
+  "profile.action.topUp": "Adicionar créditos",
+  "profile.pass.subscribe": "Obtenha o Kilo Pass para adicionar créditos e ganhar bônus",
   "profile.action.logout": "Sair",
 
   "settings.section.configuration": "Configuração",
